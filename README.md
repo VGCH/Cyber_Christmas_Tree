@@ -4,7 +4,7 @@
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white&style=for-the-badge)
 ![Home Assistant](https://img.shields.io/badge/-Home_Assistant-18BCF2?logo=homeassistant&logoColor=white&style=for-the-badge)
 
-Проект новогодней ёлки с поддержкой управления черех Home Assistant
+Проект новогодней ёлки с поддержкой управления через Home Assistant
 
 ## Подробнее о проекте в статье на Хабре
 
