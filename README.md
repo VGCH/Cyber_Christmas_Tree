@@ -1,6 +1,8 @@
 # Кибер-Ёлка на адресных светодиодах 
 
-![Local Only](https://img.shields.io/badge/Data-Local%20Only-2EA44F?logo=homeassistant&logoColor=white)
+![Christmas Tree](https://img.shields.io/badge/🎄-Christmas_Tree-2EA44F?style=for-the-badge)
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white&style=for-the-badge)
+![Home Assistant](https://img.shields.io/badge/-Home_Assistant-18BCF2?logo=homeassistant&logoColor=white&style=for-the-badge)
 
 Проект новогодней ёлки с поддержкой управления черех Home Assistant
 
