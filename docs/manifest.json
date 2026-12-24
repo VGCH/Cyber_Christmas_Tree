@@ -1,0 +1,16 @@
+{
+  "name": "CYBER TREE 31 (ESP32-C3 Super Mini)",
+  "version": "1.0.0",
+  "funding_url": "https://github.com/VGCH/Cyber_Christmas_Tree",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-C3",
+      "parts": [
+        { "path": "firmware/bootloader.bin", "offset": 0 },
+        { "path": "firmware/partitions.bin", "offset": 32768 },
+        { "path": "firmware/firmware.bin",   "offset": 65536 }
+      ]
+    }
+  ]
+}
